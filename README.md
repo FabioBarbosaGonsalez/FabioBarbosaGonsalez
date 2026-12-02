@@ -82,12 +82,3 @@ Assistente pessoal com painel em estilo HUD que roda localmente e reúne a rotin
 
 - **Tecnologias:** Python, JavaScript, CSS, Google APIs (Gmail e Calendar), Gemini.
 - **Destaques:** Junta e-mails, agenda, entregas da faculdade (Canvas) e carteira de investimentos. A IA gera um briefing do dia, responde por texto e por voz ("Olá, Jarvis") e cria compromissos e insere ativos sempre com a sua confirmação.
-
----
-
-## 📈 Estatísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=FabioBarbosaGonsalez&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FabioBarbosaGonsalez&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
-</p>
